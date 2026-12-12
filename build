@@ -1,0 +1,17 @@
+> medical-appointment-booking@1.0.0 build
+> vite build
+
+vite v5.4.21 building for production...
+transforming...
+✓ 37 modules transformed.
+rendering chunks...
+computing gzip size...
+server/build/index.html                   1.20 kB │ gzip:  0.51 kB
+server/build/assets/index-DpE_8YTR.css    4.29 kB │ gzip:  1.58 kB
+server/build/assets/index-B0bkHy5y.js   163.10 kB │ gzip: 51.57 kB
+✓ built in 614ms
+
+--- server directory ---
+server/build/index.html
+server/build/assets/index-DpE_8YTR.css
+server/build/assets/index-B0bkHy5y.js
