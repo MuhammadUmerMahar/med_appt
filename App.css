@@ -51,3 +51,11 @@ input:focus, select:focus, textarea:focus { outline: 3px solid #bce9eb; border-c
   .doctor-search__filters { grid-template-columns: 1fr; }
   .doctor-card { align-items: flex-start; flex-direction: column; }
 }
+
+/* Review Popup */
+.popup-backdrop{position:fixed;inset:0;z-index:11000;display:grid;place-items:center;padding:20px;background:rgba(15,23,42,.58)}
+.popup-dialog{position:relative;width:min(100%,520px);max-height:90vh;overflow:auto;padding:28px;border-radius:16px;background:#fff;box-shadow:0 20px 60px rgba(0,0,0,.24)}
+.popup-close{position:absolute;top:10px;right:12px;border:0;background:transparent;color:#334155;font-size:1.7rem;cursor:pointer}
+.review-popup-form{display:grid;gap:10px;padding-top:10px}
+.review-popup-form label{font-weight:650;color:#344563}
+.review-popup-form button{margin-top:8px}
